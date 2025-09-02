@@ -29,3 +29,32 @@ Ejemplos:
 - **Multiplicación (A×B):** realizo la suma de A tantas veces como `1` tenga B.  
   Ejemplo: `111011` → `111111` (3×2=6).  
 
+## Diseño del sistema 01-09-2025
+Tengo 2 opciones las cuales son:
+
+##Opción A: mover la cinta
+El cabezal queda fijo en el centro.
+La cinta avanza o retrocede una celda a la vez.
+Muy parecido a una máquina de escribir: el papel se mueve, el cabezal se queda.
+Ventajas:
+-Diseño más fiel al modelo teórico.
+-El cabezal es fijo → menos piezas móviles en él.
+-Desventajas:
+Donde necesito un sistema tipo banda transportadora (correa, rodillos), que puede ser más difícil de alinear.
+Al escribir (colocar fichas), la cinta debe quedar bien estable.
+
+##Opción B: mover el cabezal
+La cinta es estática (como una regla con casillas pintadas o fichas fijas).
+El cabezal se desplaza sobre la cinta celda por celda.
+Muy parecido al carro de una impresora.
+Ventajas:
+-Mecánicamente más fácil de construir con motores y guías lineales.
+-La cinta puede ser cartulina o plástico con cuadros marcados (no necesita rodillos).
+Desventajas:
+-No es exactamente como el modelo teórico (pero es aceptado en proyectos físicos).
+
+# Estas opciones se las preguntare al profesor para ver que me recomienda y ver si es que me acepta la opcion banda
+# La cual creo que se ria la más facil para mi de crear#
+
+**Para La cinta se decidira al momento de la respuesta del profesor 
+
