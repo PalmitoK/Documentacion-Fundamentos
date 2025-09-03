@@ -58,3 +58,14 @@ Desventajas:
 
 **Para La cinta se decidira al momento de la respuesta del profesor 
 
+
+## Actualizacion 02-09-2025
+
+Se aplicaron nuevas ideas en base a al diseño de la maquina turing por las nuevas condiciones:
+- Que sume  y reste
+- Que su numero maximo sea 18
+- Que el arduino no puede pensar ni indentificar operaciones
+
+Se crea nueva idea en base a lo entregado pero sigue en proceso de confirmacion para ver si es valido
+**Se le comentara al profesor para ver como proseguir 
+
