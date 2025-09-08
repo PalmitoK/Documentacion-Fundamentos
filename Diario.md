@@ -69,3 +69,12 @@ Se aplicaron nuevas ideas en base a al diseño de la maquina turing por las nuev
 Se crea nueva idea en base a lo entregado pero sigue en proceso de confirmacion para ver si es valido
 **Se le comentara al profesor para ver como proseguir 
 
+# 05-09-2025
+Se realizo una reunion con el profesor donde se charlon las ideas del taller y se volvio a cambiar la idea
+del diseño. Ahora utilizara un sensor de color, la cinta utilizara leds para los identificadores
+
+- Se actualizara el analicis teorico 
+- Se replantea el Diseño
+
+
+
