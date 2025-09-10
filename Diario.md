@@ -80,17 +80,17 @@ del diseño. Ahora utilizara un sensor de color, la cinta utilizara leds para lo
 Se realizo la tabla de transicion que se usara en la maquina, la cual tiene lo siguientes elementos
 
 Símbolos
-● 1 → marca un “1” en el número unario.
-● 0 → separador entre A y B.
-● B → blanco (cinta vacía).
+1 → marca un “1” en el número unario.
+0 → separador entre A y B.
+B → blanco (cinta vacía).
 Estados
-● q0 → estado inicial.
-● q1 → recorrer bloque A.
-● q2 → detectar separador (0).
-● q3 → recorrer bloque B.
-● q4 → borrar 1 de B y volver a A.
-● q5 → añadir 1 a A según contador.
-● qH → halt (fin).
+q0 → estado inicial.
+q1 → recorrer bloque A.
+q2 → detectar separador (0).
+q3 → recorrer bloque B.
+q4 → borrar 1 de B y volver a A.
+q5 → añadir 1 a A según contador.
+qH → halt (fin).
 
 Flujo para A + B
 
