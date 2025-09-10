@@ -76,5 +76,44 @@ del diseño. Ahora utilizara un sensor de color, la cinta utilizara leds para lo
 - Se actualizara el analicis teorico 
 - Se replantea el Diseño
 
+# 08-09-2025
+Se realizo la tabla de transicion que se usara en la maquina, la cual tiene lo siguientes elementos
+
+Símbolos
+● 1 → marca un “1” en el número unario.
+● 0 → separador entre A y B.
+● B → blanco (cinta vacía).
+Estados
+● q0 → estado inicial.
+● q1 → recorrer bloque A.
+● q2 → detectar separador (0).
+● q3 → recorrer bloque B.
+● q4 → borrar 1 de B y volver a A.
+● q5 → añadir 1 a A según contador.
+● qH → halt (fin).
+
+Flujo para A + B
+
+1. q0 → empieza a leer A.
+2. q1 → recorre todos los 1 de A hasta encontrar el separador 0.
+3. q2 → comienza a procesar B. Por cada 1 de B, lo borra (B) y pasa a q4. Si B está
+vacío (B), termina (qH).
+4. q4 → retrocede hasta el final de A.
+5. q5 → añade un 1 a A (dosificación) y vuelve a q2 para procesar el siguiente 1 de B.
+6. Repite hasta que B esté vacío
+
+Flujo para A - B
+
+1. q0 → empieza a leer A.
+2. q1 → recorre todos los 1 de A hasta el separador 0.
+3. q2 → procesa B. Por cada 1 de B, lo borra y va a q3 para borrar un 1
+correspondiente en A.
+4. q3 → retrocede sobre A para borrar el último 1 disponible (último de A antes del
+separador).
+5. q4 → vuelve a B para procesar el siguiente 1 de B.
+6. Cuando B está vacío (B), la máquina se detiene en qH.
+
+
+
 
 
