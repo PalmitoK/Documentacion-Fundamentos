@@ -1,6 +1,6 @@
 # Diario de Proyecto - Máquina de Turing
 
-# Integrantes: Julián Gallardo
+# Integrantes: Julián Gallardo y Antonio Tabilo
 
 ## 01-09-2025 - Julián Gallardo
 # Análisis teórico – Representación de números y operaciones
