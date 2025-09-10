@@ -79,37 +79,84 @@ del diseño. Ahora utilizara un sensor de color, la cinta utilizara leds para lo
 # 08-09-2025 - Antonio Tabilo
 Se realizo la tabla de transicion que se usara en la maquina, la cual tiene lo siguientes elementos
 
-Símbolos
-- 1 → marca un “1” en el número unario.
-- 0 → separador entre A y B.
-- B → blanco (cinta vacía).
+A + B:
 
-Estados
-- q0 → estado inicial.
-- q1 → recorrer bloque A.
-- q2 → detectar separador (0).
-- q3 → recorrer bloque B.  
-- q4 → borrar 1 de B y volver a A.
-- q5 → añadir 1 a A según contador.
-- qH → halt (fin).
+Símbolos 
+● 1 → marca un “1” (led de color rojo). 
+● 0 → separador entre A y B (led de color azul). 
+● B → blanco (led apagado). 
+Estados 
+● q0 → estado inicial. 
+● q1 → recorre todos los 1 de A hasta separador 0. 
+● q2 → procesa el bloque B. 
+● q3 → retrocede sobre A hasta encontrar el separador y convierte 0 en 1. 
+● q4 → escribe un nuevo separador 0 y vuelve a q2. 
+● qH → halt (fin). 
+Movimiento 
+● D → derecha 
+● I → izquierda 
+● - → ningún movimiento 
 
-Flujo para A + B
+A - B
 
-1. q0 → empieza a leer A.
-2. q1 → recorre todos los 1 de A hasta encontrar el separador 0.
-3. q2 → comienza a procesar B. Por cada 1 de B, lo borra (B) y pasa a q4. Si B está
-vacío (B), termina (qH).
-4. q4 → retrocede hasta el final de A.
-5. q5 → añade un 1 a A (dosificación) y vuelve a q2 para procesar el siguiente 1 de B.
-6. Repite hasta que B esté vacío
+Símbolos 
+● 1 → marca un “1” (led rojo). 
+● 0 → separador entre A y B (led de color verde). 
+● B → blanco (led apagado). 
+Estados 
+● q0 → estado inicial. 
+● q1 → recorre todos los 1 de A hasta separador 0. 
+● q2 → procesa el bloque B. 
+● q3 → retrocede sobre A hasta encontrar el separador y convierte 0 en 1. 
+● q4 → escribe un nuevo separador 0 y vuelve a q2. 
+● qH → halt (fin). 
+Movimiento 
+● D → derecha 
+● I → izquierda 
+● - → ningún movimiento 
 
-Flujo para A - B
+Tambien en el analisis teorico se cambio lo siguiente:
 
-1. q0 → empieza a leer A.
-2. q1 → recorre todos los 1 de A hasta el separador 0.
-3. q2 → procesa B. Por cada 1 de B, lo borra y va a q3 para borrar un 1
-correspondiente en A.
-4. q3 → retrocede sobre A para borrar el último 1 disponible (último de A antes del
-separador).
-5. q4 → vuelve a B para procesar el siguiente 1 de B.
-6. Cuando B está vacío (B), la máquina se detiene en qH.
+Elementos físicos para la lógica en la cinta
+
+En esta implementación de la Máquina de Turing, se reemplazan los elementos tradicionales de imanes o marcas físicas por LEDs y un sensor óptico, los cuales cumplen la función de representar y leer los símbolos de la cinta:
+
+LEDs en los huecos de la cinta:
+
+Cada celda de la cinta contiene un LED que puede estar encendido o apagado, y su color representa el tipo de símbolo.
+
+LED rojo encendido → representa el símbolo 1 (unidad).
+
+LED azul encendido → representa el separador 0 en la operación de suma.
+
+LED verde encendido → representa el separador 0 en la operación de resta.
+
+LED apagado → representa una celda vacía B.
+
+Cabezal con sensor óptico:
+
+Detecta si el LED de la celda actual está encendido o apagado.
+
+Reconoce el color del LED para distinguir los bloques A, B y el separador.
+
+Permite que la máquina aplique las reglas de transición correctamente según el estado y el símbolo leído.
+
+el flujo es el siguiente:
+
+Suma (A + B): 
+1. El cabezal recorre el bloque A hasta detectar el separador 0. 
+2. En el bloque B, por cada LED rojo encendido, se apaga el LED (B), el cabezal retrocede al 
+bloque A, enciende un LED rojo adicional, y regresa al bloque B. 
+3. Si el bloque B está vacío (LED apagado), la máquina se detiene. 
+4. Resultado final: A + B en notación unaria, representada por los LEDs encendidos en el 
+bloque A. 
+
+Resta (A − B, con A ≥ B): 
+1. El cabezal recorre el bloque A hasta detectar el separador 0. 
+2. En el bloque B, por cada LED rojo encendido, el cabezal retrocede al bloque A y apaga un 
+LED rojo (última unidad disponible), luego regresa al bloque B. 
+3. Si el bloque B está vacío (LED apagado), la máquina se detiene. 
+4. Resultado final: A − B en notación unaria, representada por los LEDs encendidos en el 
+bloque A. 
+
+ 
