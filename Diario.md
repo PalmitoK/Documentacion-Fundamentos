@@ -76,7 +76,7 @@ del diseño. Ahora utilizara un sensor de color, la cinta utilizara leds para lo
 - Se actualizara el analicis teorico 
 - Se replantea el Diseño
 
-# 08-09-2025
+# 08-09-2025 - Antonio Tabilo
 Se realizo la tabla de transicion que se usara en la maquina, la cual tiene lo siguientes elementos
 
 Símbolos
