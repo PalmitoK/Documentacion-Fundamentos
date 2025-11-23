@@ -127,22 +127,30 @@ offset_bottom = 40.0
 
 [node name="Rojo" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
-text = "Pincel Rojo"
+text = "Escribir"
 
 [node name="Azul" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
+text = "Suma
+"
 
 [node name="Verde" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
+text = "Resta
+"
 
 [node name="Borrador" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
+text = "Borrar
+"
 
 [node name="Ejecutar" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
+text = "Ejecutar"
 
 [node name="Reiniciar" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
+text = "Reiniciar"
 
 [node name="LogicController" type="Node" parent="."]
 script = ExtResource("4_pbw6q")

@@ -110,10 +110,24 @@ func _ejecutar_paso():
 	
 	if accion == null or estado_actual == TuringDefs.State.QH:
 		print("FIN PROCESO")
-		if ui_label: ui_label.text = "FIN DEL CÁLCULO"
+		if ui_label: ui_label.text = "CÁLCULO TERMINADO"
+		
+		# TRUCO VISUAL: Limpiar el separador sobrante al final
+		# Como la máquina acaba de escribir un separador y moverse a la derecha (Blank),
+		# el separador azul/verde está justo una casilla atrás (index_cabezal - 1).
+		
+		var index_atras = index_cabezal - 1
+		if index_atras >= 0 and index_atras < cinta_visuals.size():
+			var cubo_anterior = cinta_visuals[index_atras]
+			
+			# Si lo que quedó atrás es un separador (Azul o Verde), lo apagamos
+			if cubo_anterior.valor_logico == TuringDefs.ColorCode.AZUL or cubo_anterior.valor_logico == TuringDefs.ColorCode.VERDE:
+				print("Limpiando separador final...")
+				cubo_anterior.pintar(TuringDefs.ColorCode.BLANCO)
+		
 		simulando = false
 		return
-		
+	# -------------------------
 	cubo.pintar(accion["write"])
 	
 	estado_actual = accion["next"]
