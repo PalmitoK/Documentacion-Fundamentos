@@ -1,0 +1,62 @@
+[gd_scene load_steps=6 format=3 uid="uid://dmorpt0tjq47d"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_c1w88"]
+size = Vector3(0.8, 0.02, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r150o"]
+albedo_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_idj7w"]
+size = Vector3(0.5, 0.1, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kln2b"]
+size = Vector3(0.05, 0.05, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rgh2o"]
+albedo_color = Color(0.1254902, 0.1254902, 0.1254902, 1)
+
+[node name="Main" type="Node3D"]
+transform = Transform3D(0.73007876, 0, 0.68336296, 0, 1, 0, -0.68336296, 0, 0.73007876, 0, 0, 0)
+
+[node name="Base" type="Node3D" parent="."]
+
+[node name="Tablero" type="MeshInstance3D" parent="Base"]
+transform = Transform3D(-0.7242561, 0, -0.68953097, 0, 1, 0, 0.68953097, 0, -0.7242561, 0.019, -0.01, -0.017)
+mesh = SubResource("BoxMesh_c1w88")
+surface_material_override/0 = SubResource("StandardMaterial3D_r150o")
+
+[node name="SoporteRiel" type="MeshInstance3D" parent="Base"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.1)
+mesh = SubResource("BoxMesh_idj7w")
+
+[node name="Arduino" type="MeshInstance3D" parent="Base"]
+
+[node name="FuentePoder" type="MeshInstance3D" parent="Base"]
+
+[node name="MT" type="Node3D" parent="."]
+
+[node name="Riel" type="MeshInstance3D" parent="MT"]
+
+[node name="Cabezal" type="MeshInstance3D" parent="MT"]
+
+[node name="SensorDeLuz" type="SpotLight3D" parent="MT/Cabezal"]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.17751199, 0, 1.7256424)
+
+[node name="Cinta" type="Node3D" parent="MT"]
+
+[node name="Cubo0" type="Node3D" parent="MT/Cinta"]
+
+[node name="Body0" type="MeshInstance3D" parent="MT/Cinta/Cubo0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03929104, 0.08312683, -0.3128332)
+mesh = SubResource("BoxMesh_kln2b")
+surface_material_override/0 = SubResource("StandardMaterial3D_rgh2o")
+
+[node name="Led0" type="OmniLight3D" parent="MT/Cinta/Cubo0/Body0"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.24334751, 0.037734985, -0.021688394)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.085734114, 0.16543579, 0.009689156)
+
+[node name="UI" type="CanvasLayer" parent="."]
