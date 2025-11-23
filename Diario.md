@@ -160,4 +160,21 @@ En esta implementación de la Máquina de Turing, se reemplazan los elementos tr
 3. Si el bloque B está vacío (LED apagado), la máquina se detiene  
 4. Resultado final: **A − B** en notación unaria, representada por los LEDs encendidos en el bloque A
 
- 
+# 22-11-2025 - Antonio Tabilo
+
+**Desarrollo de logica del simulador virtual**
+Se decidió crear una simulación interactiva en 3D utilizando el motor Godot para validar la lógica de las tablas de transición y visualizar el comportamiento físico antes de la construcción final.
+
+**Implementación del entorno:**
+* Se recreó la maqueta física digitalmente: una cinta fija de 18 cubos con un riel superior y un cabezal móvil.
+* Se programaron los cubos (`Cubo.gd`) como cuerpos estáticos con detección de clics, permitiendo "pintar" los LEDs mediante una interfaz de usuario (UI).
+* Se implementó una cámara híbrida (`CameraMov.gd`) que permite navegación libre para editar la cinta y un "Modo Seguimiento" que enfoca automáticamente el cabezal durante la ejecución.
+
+**Ajustes en la Lógica (`LogicController.gd`):**
+* Se transcribieron las tablas de verdad teóricas al código.
+* **Corrección crítica en la Resta:** Se detectó que la lógica original fallaba al dejar espacios en blanco ("huecos") en el bloque A, lo que detenía la máquina prematuramente. Se corrigió implementando una estrategia de **"Separador Móvil"**: en lugar de borrar el número en B, el separador verde se desplaza, garantizando que no queden huecos intermedios.
+
+**Control de Movimiento (`Main.gd`):**
+* Se programó el desplazamiento del cabezal utilizando *Tweens* para simular el movimiento del motor paso a paso.
+* Se aseguró que el movimiento siga estrictamente el orden físico de los cubos (de izquierda a derecha).
+* Se añadió una rutina de limpieza final: al llegar al estado *Halt* ($q_H$), la máquina borra automáticamente el separador sobrante y ajusta la posición del cabezal para mostrar el resultado limpio.
