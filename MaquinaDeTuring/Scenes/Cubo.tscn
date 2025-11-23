@@ -1,6 +1,12 @@
-[gd_scene format=3 uid="uid://yrm8wyo235yp"]
+[gd_scene load_steps=3 format=3 uid="uid://yrm8wyo235yp"]
 
-[node name="Cubo0" type="Node3D"]
+[ext_resource type="Script" uid="uid://86gr18xjmrf8" path="res://Scripts/Cubo.gd" id="1_62qnu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_62qnu"]
+size = Vector3(0.05, 0.05, 0.05)
+
+[node name="Cubo0" type="StaticBody3D"]
+script = ExtResource("1_62qnu")
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="."]
 
@@ -18,3 +24,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.014669418, 0)
 radius = 0.008
 radial_segments = 24
 rings = 24
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_62qnu")
