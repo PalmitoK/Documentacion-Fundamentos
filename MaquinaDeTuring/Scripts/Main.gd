@@ -127,7 +127,7 @@ func _ejecutar_paso():
 		
 		simulando = false
 		return
-	# -------------------------
+	
 	cubo.pintar(accion["write"])
 	
 	estado_actual = accion["next"]
