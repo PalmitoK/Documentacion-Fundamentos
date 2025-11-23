@@ -1,19 +1,21 @@
-[gd_scene load_steps=6 format=3 uid="uid://dmorpt0tjq47d"]
+[gd_scene load_steps=8 format=3 uid="uid://dmorpt0tjq47d"]
+
+[ext_resource type="PackedScene" uid="uid://dwhn0sryp1nov" path="res://Scenes/ SoporteRiel.tscn" id="1_kln2b"]
+[ext_resource type="PackedScene" uid="uid://yrm8wyo235yp" path="res://Scenes/Cubo.tscn" id="1_r150o"]
+[ext_resource type="PackedScene" uid="uid://boyaiw6ctmjf0" path="res://Scenes/Cabezal.tscn" id="2_rgh2o"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_c1w88"]
-size = Vector3(0.8, 0.02, 0.4)
+size = Vector3(2, 0.02, 2)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r150o"]
 albedo_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_idj7w"]
-size = Vector3(0.5, 0.1, 0.05)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_idj7w"]
+albedo_color = Color(0, 0.4336632, 0.97941273, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_kln2b"]
-size = Vector3(0.05, 0.05, 0.05)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rgh2o"]
-albedo_color = Color(0.1254902, 0.1254902, 0.1254902, 1)
+material = SubResource("StandardMaterial3D_idj7w")
+size = Vector3(0.07, 0.01, 0.05)
 
 [node name="Main" type="Node3D"]
 transform = Transform3D(0.73007876, 0, 0.68336296, 0, 1, 0, -0.68336296, 0, 0.73007876, 0, 0, 0)
@@ -25,11 +27,12 @@ transform = Transform3D(-0.7242561, 0, -0.68953097, 0, 1, 0, 0.68953097, 0, -0.7
 mesh = SubResource("BoxMesh_c1w88")
 surface_material_override/0 = SubResource("StandardMaterial3D_r150o")
 
-[node name="SoporteRiel" type="MeshInstance3D" parent="Base"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.1)
-mesh = SubResource("BoxMesh_idj7w")
+[node name="SoporteRiel" parent="Base" instance=ExtResource("1_kln2b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.057565115, 0.100701906, 0.2541757)
 
 [node name="Arduino" type="MeshInstance3D" parent="Base"]
+transform = Transform3D(0.6925965, 0, -0.72132516, 0, 1, 0, 0.72132516, 0, 0.6925965, -0.10052734, 0.0029907227, 0.08623204)
+mesh = SubResource("BoxMesh_kln2b")
 
 [node name="FuentePoder" type="MeshInstance3D" parent="Base"]
 
@@ -37,24 +40,16 @@ mesh = SubResource("BoxMesh_idj7w")
 
 [node name="Riel" type="MeshInstance3D" parent="MT"]
 
-[node name="Cabezal" type="MeshInstance3D" parent="MT"]
-
-[node name="SensorDeLuz" type="SpotLight3D" parent="MT/Cabezal"]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.17751199, 0, 1.7256424)
+[node name="Cabezal" parent="MT" instance=ExtResource("2_rgh2o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.208379, 0.07595825, -0.22262414)
 
 [node name="Cinta" type="Node3D" parent="MT"]
 
-[node name="Cubo0" type="Node3D" parent="MT/Cinta"]
-
-[node name="Body0" type="MeshInstance3D" parent="MT/Cinta/Cubo0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03929104, 0.08312683, -0.3128332)
-mesh = SubResource("BoxMesh_kln2b")
-surface_material_override/0 = SubResource("StandardMaterial3D_rgh2o")
-
-[node name="Led0" type="OmniLight3D" parent="MT/Cinta/Cubo0/Body0"]
+[node name="Cubo0" parent="MT/Cinta" instance=ExtResource("1_r150o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36476004, 0.046459198, -1.0113132)
 
 [node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.24334751, 0.037734985, -0.021688394)
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.059179083, 0.037734985, -0.1940724)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.085734114, 0.16543579, 0.009689156)
