@@ -18,7 +18,6 @@ const ANCHO_CELDA = 0.05
 const VELOCIDAD_PASO = 0.5
 
 func _ready():
-	# EN LUGAR DE GENERAR, CARGAMOS LOS QUE YA PUSISTE
 	cargar_cinta_existente()
 
 func cargar_cinta_existente():
@@ -112,19 +111,26 @@ func _ejecutar_paso():
 		print("FIN PROCESO")
 		if ui_label: ui_label.text = "CÁLCULO TERMINADO"
 		
-		# TRUCO VISUAL: Limpiar el separador sobrante al final
-		# Como la máquina acaba de escribir un separador y moverse a la derecha (Blank),
-		# el separador azul/verde está justo una casilla atrás (index_cabezal - 1).
-		
+		# 1. Identificar dónde quedó el separador (una celda atrás)
 		var index_atras = index_cabezal - 1
+		
 		if index_atras >= 0 and index_atras < cinta_visuals.size():
 			var cubo_anterior = cinta_visuals[index_atras]
 			
-			# Si lo que quedó atrás es un separador (Azul o Verde), lo apagamos
+			# 2. Si hay un separador sobrante (Azul/Verde), lo borramos
 			if cubo_anterior.valor_logico == TuringDefs.ColorCode.AZUL or cubo_anterior.valor_logico == TuringDefs.ColorCode.VERDE:
-				print("Limpiando separador final...")
+				print("Limpiando separador final y ajustando cabezal...")
 				cubo_anterior.pintar(TuringDefs.ColorCode.BLANCO)
-		
+				
+				# 3. CORRECCIÓN DE MOVIMIENTO:
+				# Retrocedemos el cabezal visualmente a la posición del separador borrado
+				# para que la máquina no quede "pasada" en un espacio vacío.
+				var tween_final = create_tween()
+				tween_final.tween_property(cabezal, "position:x", cubo_anterior.position.x, 0.5).set_trans(Tween.TRANS_SINE)
+				
+				# Actualizamos el índice lógico para que coincida con lo visual
+				index_cabezal = index_atras
+
 		simulando = false
 		return
 	
@@ -216,7 +222,6 @@ func _on_button_6_pressed() -> void:
 	cabezal.position.x = 0
 	index_cabezal = 0
 	
-	# Borrar toda la cinta (Pintar de blanco)
 	for cubo in cinta_visuals:
 		cubo.pintar(TuringDefs.ColorCode.BLANCO)
 	
