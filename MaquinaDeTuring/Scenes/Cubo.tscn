@@ -12,3 +12,9 @@ size = Vector3(0.05, 0.05, 0.05)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0008497238, 0.0049972534, 0)
 operation = 2
 size = Vector3(0.045, 0.05, 0.05)
+
+[node name="Led" type="CSGSphere3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.014669418, 0)
+radius = 0.008
+radial_segments = 24
+rings = 24

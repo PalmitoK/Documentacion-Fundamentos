@@ -1,6 +1,3 @@
 [gd_scene format=3 uid="uid://boyaiw6ctmjf0"]
 
-[node name="Cabezal" type="MeshInstance3D"]
-
-[node name="SensorDeLuz" type="SpotLight3D" parent="."]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.17751199, 0, 1.7256424)
+[node name="CSGCombiner3D" type="CSGCombiner3D"]

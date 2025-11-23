@@ -1,8 +1,7 @@
-[gd_scene load_steps=8 format=3 uid="uid://dmorpt0tjq47d"]
+[gd_scene load_steps=9 format=3 uid="uid://dmorpt0tjq47d"]
 
 [ext_resource type="PackedScene" uid="uid://dwhn0sryp1nov" path="res://Scenes/ SoporteRiel.tscn" id="1_kln2b"]
 [ext_resource type="PackedScene" uid="uid://yrm8wyo235yp" path="res://Scenes/Cubo.tscn" id="1_r150o"]
-[ext_resource type="PackedScene" uid="uid://boyaiw6ctmjf0" path="res://Scenes/Cabezal.tscn" id="2_rgh2o"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_c1w88"]
 size = Vector3(2, 0.02, 2)
@@ -17,6 +16,13 @@ albedo_color = Color(0, 0.4336632, 0.97941273, 1)
 material = SubResource("StandardMaterial3D_idj7w")
 size = Vector3(0.07, 0.01, 0.05)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kln2b"]
+albedo_color = Color(0.6985035, 0.45931673, 7.70092e-07, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rgh2o"]
+material = SubResource("StandardMaterial3D_kln2b")
+size = Vector3(0.03, 0.03, 0.03)
+
 [node name="Main" type="Node3D"]
 transform = Transform3D(0.73007876, 0, 0.68336296, 0, 1, 0, -0.68336296, 0, 0.73007876, 0, 0, 0)
 
@@ -28,7 +34,7 @@ mesh = SubResource("BoxMesh_c1w88")
 surface_material_override/0 = SubResource("StandardMaterial3D_r150o")
 
 [node name="SoporteRiel" parent="Base" instance=ExtResource("1_kln2b")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.057565115, 0.100701906, 0.2541757)
+transform = Transform3D(0.69752777, 0, -0.7165577, 0, 1, 0, 0.7165577, 0, 0.69752777, 0.0647395, 0.03814087, 0.24701327)
 
 [node name="Arduino" type="MeshInstance3D" parent="Base"]
 transform = Transform3D(0.6925965, 0, -0.72132516, 0, 1, 0, 0.72132516, 0, 0.6925965, -0.10052734, 0.0029907227, 0.08623204)
@@ -40,13 +46,26 @@ mesh = SubResource("BoxMesh_kln2b")
 
 [node name="Riel" type="MeshInstance3D" parent="MT"]
 
-[node name="Cabezal" parent="MT" instance=ExtResource("2_rgh2o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.208379, 0.07595825, -0.22262414)
+[node name="Cabezal" type="MeshInstance3D" parent="MT"]
+transform = Transform3D(0.73268545, 0, 0.68056744, 0, 1, 0, -0.68056744, 0, 0.73268545, 0.20078933, 0.07883453, 0.38657147)
+mesh = SubResource("BoxMesh_rgh2o")
 
 [node name="Cinta" type="Node3D" parent="MT"]
 
 [node name="Cubo0" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36476004, 0.046459198, -1.0113132)
+transform = Transform3D(0.6952985, 0, -0.7187212, 0, 1, 0, 0.7187212, 0, 0.6952985, 0.20556082, 0.02778244, 0.38711357)
+
+[node name="Cubo1" parent="MT/Cinta" instance=ExtResource("1_r150o")]
+transform = Transform3D(0.6952985, 0, -0.7187212, 0, 1, 0, 0.7187212, 0, 0.6952985, 0.17052393, 0.02778244, 0.35281378)
+
+[node name="Cubo2" parent="MT/Cinta" instance=ExtResource("1_r150o")]
+transform = Transform3D(0.6952985, 0, -0.7187212, 0, 1, 0, 0.7187212, 0, 0.6952985, 0.13442089, 0.02778244, 0.31810123)
+
+[node name="Cubo3" parent="MT/Cinta" instance=ExtResource("1_r150o")]
+transform = Transform3D(0.6952985, 0, -0.7187212, 0, 1, 0, 0.7187212, 0, 0.6952985, 0.09885931, 0.02778244, 0.2792766)
+
+[node name="Cubo4" parent="MT/Cinta" instance=ExtResource("1_r150o")]
+transform = Transform3D(0.6952985, 0, -0.7187212, 0, 1, 0, 0.7187212, 0, 0.6952985, 0.06205474, 0.02778244, 0.24301918)
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0.059179083, 0.037734985, -0.1940724)
