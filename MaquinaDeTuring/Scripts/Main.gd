@@ -47,9 +47,18 @@ func cargar_cinta_existente():
 
 # --- INTERACCIÓN ---
 func _on_cubo_cliqueado(cubo_ref):
-	print("RECIBIDO EN MAIN: ", cubo_ref.name)
 	if simulando: return
-	cubo_ref.pintar(pincel_actual)
+	
+	# LÓGICA DE INTERRUPTOR (Toggle):
+	# 1. ¿El cubo ya tiene el color que tengo en el pincel?
+	if cubo_ref.valor_logico == pincel_actual:
+		# Sí, entonces lo APAGAMOS (Lo ponemos en Blanco/Negro)
+		print("Apagando cubo")
+		cubo_ref.pintar(TuringDefs.ColorCode.BLANCO)
+	else:
+		# No, tiene otro color (o estaba apagado), así que lo PINTAMOS
+		print("Encendiendo cubo con color: ", pincel_actual)
+		cubo_ref.pintar(pincel_actual)
 
 func _on_btn_rojo_pressed(): pincel_actual = TuringDefs.ColorCode.ROJO
 func _on_btn_azul_pressed(): pincel_actual = TuringDefs.ColorCode.AZUL
@@ -129,25 +138,73 @@ func _ejecutar_paso():
 		
 	tween.tween_callback(_ejecutar_paso)
 	
+# --- BOTÓN 1: PINCEL ROJO (Dato 1) ---
 func _on_button_pressed() -> void:
-	pass # Replace with function body.
+	pincel_actual = TuringDefs.ColorCode.ROJO
+	print("Pincel seleccionado: ROJO (1)")
+	if ui_label: ui_label.text = "Pincel: ROJO"
 
-
+# --- BOTÓN 2: PINCEL AZUL (Separador Suma) ---
 func _on_button_2_pressed() -> void:
-	pass # Replace with function body.
+	pincel_actual = TuringDefs.ColorCode.AZUL
+	print("Pincel seleccionado: AZUL (Suma)")
+	if ui_label: ui_label.text = "Pincel: AZUL (+)"
 
-
+# --- BOTÓN 3: PINCEL VERDE (Separador Resta) ---
 func _on_button_3_pressed() -> void:
-	pass # Replace with function body.
+	pincel_actual = TuringDefs.ColorCode.VERDE
+	print("Pincel seleccionado: VERDE (Resta)")
+	if ui_label: ui_label.text = "Pincel: VERDE (-)"
 
-
+# --- BOTÓN 4: BORRADOR (Blanco) ---
 func _on_button_4_pressed() -> void:
-	pass # Replace with function body.
+	pincel_actual = TuringDefs.ColorCode.BLANCO
+	print("Pincel seleccionado: BORRADOR")
+	if ui_label: ui_label.text = "Pincel: BORRADOR"
 
-
+# --- BOTÓN 5: EJECUTAR SIMULACIÓN ---
 func _on_button_5_pressed() -> void:
-	pass # Replace with function body.
+	if simulando: return # Si ya corre, no hacer nada
+	
+	# 1. Detectar si es Suma o Resta buscando el color del separador
+	modo_suma = true # Por defecto asumimos suma
+	var separador_encontrado = false
+	
+	for cubo in cinta_visuals:
+		if cubo.valor_logico == TuringDefs.ColorCode.VERDE:
+			modo_suma = false # Es Resta
+			separador_encontrado = true
+			break
+		elif cubo.valor_logico == TuringDefs.ColorCode.AZUL:
+			modo_suma = true # Es Suma
+			separador_encontrado = true
+			break
+	
+	# 2. Configurar inicio
+	simulando = true
+	estado_actual = TuringDefs.State.Q0
+	index_cabezal = 0
+	cabezal.position.x = 0 # Mover cabezal visual al inicio
+	
+	# 3. Feedback en pantalla
+	var texto_modo = "SUMA (Azul)" if modo_suma else "RESTA (Verde)"
+	if not separador_encontrado: texto_modo = "SIN SEPARADOR (Default: Suma)"
+	
+	print("Iniciando simulación. Modo: ", texto_modo)
+	if ui_label: ui_label.text = "EJECUTANDO: " + texto_modo
+	
+	# 4. Arrancar el bucle
+	_ejecutar_paso()
 
-
+# --- BOTÓN 6: REINICIAR (Reset) ---
 func _on_button_6_pressed() -> void:
-	pass # Replace with function body.
+	simulando = false
+	cabezal.position.x = 0
+	index_cabezal = 0
+	
+	# Borrar toda la cinta (Pintar de blanco)
+	for cubo in cinta_visuals:
+		cubo.pintar(TuringDefs.ColorCode.BLANCO)
+	
+	print("Máquina reiniciada")
+	if ui_label: ui_label.text = "Cinta Borrada. Lista para usar."

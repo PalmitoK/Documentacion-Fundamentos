@@ -125,30 +125,31 @@ sky_mode = 1
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Button" type="Button" parent="UI/VBoxContainer"]
+[node name="Rojo" type="Button" parent="UI/VBoxContainer"]
+layout_mode = 2
+text = "Pincel Rojo"
+
+[node name="Azul" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
 
-[node name="Button2" type="Button" parent="UI/VBoxContainer"]
+[node name="Verde" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
 
-[node name="Button3" type="Button" parent="UI/VBoxContainer"]
+[node name="Borrador" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
 
-[node name="Button4" type="Button" parent="UI/VBoxContainer"]
+[node name="Ejecutar" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
 
-[node name="Button5" type="Button" parent="UI/VBoxContainer"]
-layout_mode = 2
-
-[node name="Button6" type="Button" parent="UI/VBoxContainer"]
+[node name="Reiniciar" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
 
 [node name="LogicController" type="Node" parent="."]
 script = ExtResource("4_pbw6q")
 
-[connection signal="pressed" from="UI/VBoxContainer/Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="UI/VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
-[connection signal="pressed" from="UI/VBoxContainer/Button3" to="." method="_on_button_3_pressed"]
-[connection signal="pressed" from="UI/VBoxContainer/Button4" to="." method="_on_button_4_pressed"]
-[connection signal="pressed" from="UI/VBoxContainer/Button5" to="." method="_on_button_5_pressed"]
-[connection signal="pressed" from="UI/VBoxContainer/Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="UI/VBoxContainer/Rojo" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="UI/VBoxContainer/Azul" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="UI/VBoxContainer/Verde" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="UI/VBoxContainer/Borrador" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="UI/VBoxContainer/Ejecutar" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="UI/VBoxContainer/Reiniciar" to="." method="_on_button_6_pressed"]

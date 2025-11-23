@@ -1,6 +1,11 @@
-[gd_scene load_steps=3 format=3 uid="uid://yrm8wyo235yp"]
+[gd_scene load_steps=4 format=3 uid="uid://yrm8wyo235yp"]
 
 [ext_resource type="Script" uid="uid://86gr18xjmrf8" path="res://Scripts/Cubo.gd" id="1_62qnu"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_62qnu"]
+radius = 0.008
+height = 0.012
+is_hemisphere = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_62qnu"]
 size = Vector3(0.05, 0.05, 0.05)
@@ -19,11 +24,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0008497238, 0.0049972534, 
 operation = 2
 size = Vector3(0.045, 0.05, 0.05)
 
-[node name="Led" type="CSGSphere3D" parent="CSGCombiner3D"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.014669418, 0)
-radius = 0.008
-radial_segments = 24
-rings = 24
+[node name="Led" type="MeshInstance3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.017990112, 0)
+mesh = SubResource("SphereMesh_62qnu")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 shape = SubResource("BoxShape3D_62qnu")

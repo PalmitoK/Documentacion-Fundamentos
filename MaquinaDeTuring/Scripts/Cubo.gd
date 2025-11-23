@@ -6,7 +6,7 @@ signal cubo_cliqueado(nodo_cubo)
 # --- REFERENCIAS ---
 # Ajusta "CSGCombiner3D/Led" si tu jerarquía es distinta.
 # "Led" es tu CSGSphere3D
-@onready var esfera_led: CSGSphere3D = $CSGCombiner3D/Led
+@onready var esfera_led: MeshInstance3D = $CSGCombiner3D/Led
 
 # Si tienes una luz real (OmniLight3D) dentro de la esfera, descomenta esta línea:
 # @onready var luz_real: OmniLight3D = $CSGCombiner3D/Led/OmniLight3D 
