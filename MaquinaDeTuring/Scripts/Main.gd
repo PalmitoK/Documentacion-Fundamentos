@@ -5,6 +5,7 @@ extends Node3D
 @onready var cabezal = $MT/Cabezal
 @onready var logic = $LogicController
 @onready var ui_label = $CanvasLayer/Label 
+@onready var camara = $Camera3D
 
 # --- VARIABLES ---
 var cinta_visuals = [] # Aquí guardaremos la lista de tus cubos manuales
@@ -134,6 +135,7 @@ func _ejecutar_paso():
 				tween_back.tween_property(cabezal, "position:x", cubo_atras.position.x, 0.5).set_trans(Tween.TRANS_SINE)
 
 		simulando = false
+		if camara: camara.desactivar_seguimiento()
 		return
 	
 	cubo.pintar(accion["write"])
@@ -207,6 +209,7 @@ func _on_button_5_pressed() -> void:
 	estado_actual = TuringDefs.State.Q0
 	index_cabezal = 0
 	cabezal.position.x = 0 # Mover cabezal visual al inicio
+	if camara: camara.activar_seguimiento(cabezal)
 	
 	# 3. Feedback en pantalla
 	var texto_modo = "SUMA (Azul)" if modo_suma else "RESTA (Verde)"
@@ -221,6 +224,7 @@ func _on_button_5_pressed() -> void:
 # --- BOTÓN 6: REINICIAR (Reset) ---
 func _on_button_6_pressed() -> void:
 	simulando = false
+	if camara: camara.desactivar_seguimiento()
 	cabezal.position.x = 0
 	index_cabezal = 0
 	
