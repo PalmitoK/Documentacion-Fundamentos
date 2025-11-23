@@ -108,28 +108,30 @@ func _ejecutar_paso():
 	var accion = logic.obtener_transicion(estado_actual, color_leido, modo_suma)
 	
 	if accion == null or estado_actual == TuringDefs.State.QH:
-		print("FIN PROCESO")
+		print("FIN PROCESO - Iniciando limpieza final")
 		if ui_label: ui_label.text = "CÁLCULO TERMINADO"
 		
-		# 1. Identificar dónde quedó el separador (una celda atrás)
-		var index_atras = index_cabezal - 1
+		# --- RUTINA DE LIMPIEZA FINAL INTELIGENTE ---
 		
-		if index_atras >= 0 and index_atras < cinta_visuals.size():
-			var cubo_anterior = cinta_visuals[index_atras]
-			
-			# 2. Si hay un separador sobrante (Azul/Verde), lo borramos
-			if cubo_anterior.valor_logico == TuringDefs.ColorCode.AZUL or cubo_anterior.valor_logico == TuringDefs.ColorCode.VERDE:
-				print("Limpiando separador final y ajustando cabezal...")
-				cubo_anterior.pintar(TuringDefs.ColorCode.BLANCO)
+		# 1. Revisar DÓNDE quedó el cabezal (Celda Actual)
+		# En la RESTA, la máquina termina moviéndose a la IZQUIERDA, cayendo SOBRE el separador.
+		var cubo_actual = cinta_visuals[index_cabezal]
+		if cubo_actual.valor_logico == TuringDefs.ColorCode.VERDE or cubo_actual.valor_logico == TuringDefs.ColorCode.AZUL:
+			print("Limpiando separador bajo el cabezal...")
+			cubo_actual.pintar(TuringDefs.ColorCode.BLANCO)
+		
+		# 2. Revisar la celda de ATRÁS (Celda Anterior)
+		# En la SUMA, la máquina termina moviéndose a la DERECHA, dejando el separador atrás.
+		var index_atras = index_cabezal - 1
+		if index_atras >= 0:
+			var cubo_atras = cinta_visuals[index_atras]
+			if cubo_atras.valor_logico == TuringDefs.ColorCode.VERDE or cubo_atras.valor_logico == TuringDefs.ColorCode.AZUL:
+				print("Limpiando separador anterior...")
+				cubo_atras.pintar(TuringDefs.ColorCode.BLANCO)
 				
-				# 3. CORRECCIÓN DE MOVIMIENTO:
-				# Retrocedemos el cabezal visualmente a la posición del separador borrado
-				# para que la máquina no quede "pasada" en un espacio vacío.
-				var tween_final = create_tween()
-				tween_final.tween_property(cabezal, "position:x", cubo_anterior.position.x, 0.5).set_trans(Tween.TRANS_SINE)
-				
-				# Actualizamos el índice lógico para que coincida con lo visual
-				index_cabezal = index_atras
+				# Si borramos atrás, movemos el cabezal visualmente para que no quede en el aire
+				var tween_back = create_tween()
+				tween_back.tween_property(cabezal, "position:x", cubo_atras.position.x, 0.5).set_trans(Tween.TRANS_SINE)
 
 		simulando = false
 		return

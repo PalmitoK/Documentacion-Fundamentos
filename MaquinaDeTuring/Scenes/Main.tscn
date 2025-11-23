@@ -33,7 +33,7 @@ script = ExtResource("1_rgh2o")
 [node name="Base" type="Node3D" parent="."]
 
 [node name="Tablero" type="MeshInstance3D" parent="Base"]
-transform = Transform3D(-0.7242561, 0, -0.68953097, 0, 1, 0, 0.68953097, 0, -0.7242561, 0.019, -0.01, -0.017)
+transform = Transform3D(-0.7242561, 0, -0.68953097, 0, 1, 0, 0.68953097, 0, -0.7242561, -0.5218287, -0.01, 0.005970478)
 mesh = SubResource("BoxMesh_c1w88")
 surface_material_override/0 = SubResource("StandardMaterial3D_r150o")
 
@@ -111,7 +111,7 @@ transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9
 transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.8610786, 0.02778244, 0.1093643)
 
 [node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(-0.99940306, 0, -0.03455046, 0, 1, 0, 0.03455046, 0, -0.99940306, -0.11791074, 0.04496765, -0.17045662)
+transform = Transform3D(-0.99612904, 0, -0.08790323, 0, 1, 0, 0.08790323, 0, -0.99612904, -0.13101155, 0.04496765, -0.18271911)
 keep_aspect = 0
 script = ExtResource("4_v1gob")
 
