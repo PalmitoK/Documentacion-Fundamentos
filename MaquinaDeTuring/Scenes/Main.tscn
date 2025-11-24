@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://dmorpt0tjq47d"]
+[gd_scene load_steps=14 format=3 uid="uid://dmorpt0tjq47d"]
 
 [ext_resource type="PackedScene" uid="uid://dwhn0sryp1nov" path="res://Scenes/ SoporteRiel.tscn" id="1_kln2b"]
 [ext_resource type="PackedScene" uid="uid://yrm8wyo235yp" path="res://Scenes/Cubo.tscn" id="1_r150o"]
@@ -26,8 +26,24 @@ albedo_color = Color(0.6985035, 0.45931673, 7.70092e-07, 1)
 material = SubResource("StandardMaterial3D_kln2b")
 size = Vector3(0.03, 0.03, 0.03)
 
+[sub_resource type="FontFile" id="FontFile_pbw6q"]
+cache/0/32/0/ascent = 0.0
+cache/0/32/0/descent = 0.0
+cache/0/32/0/underline_position = 0.0
+cache/0/32/0/underline_thickness = 0.0
+cache/0/32/0/scale = 1.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_v1gob"]
+font = SubResource("FontFile_pbw6q")
+font_size = 32
+
 [node name="Main" type="Node3D"]
-transform = Transform3D(0.73007876, 0, 0.68336296, 0, 1, 0, -0.68336296, 0, 0.73007876, 0, 0, 0)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
 script = ExtResource("1_rgh2o")
 
 [node name="Base" type="Node3D" parent="."]
@@ -38,7 +54,7 @@ mesh = SubResource("BoxMesh_c1w88")
 surface_material_override/0 = SubResource("StandardMaterial3D_r150o")
 
 [node name="SoporteRiel" parent="Base" instance=ExtResource("1_kln2b")]
-transform = Transform3D(0.9933265, 0, 0.11533567, 0, 1, 0, -0.11533567, 0, 0.9933265, -0.43371192, 0.03814087, 0.06499812)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.443, 0.037, 0)
 
 [node name="Arduino" type="MeshInstance3D" parent="Base"]
 transform = Transform3D(0.9986167, 0, 0.05257994, 0, 1, 0, -0.05257994, 0, 0.9986167, -0.38621104, 0.0029907227, 0.47850204)
@@ -47,68 +63,69 @@ mesh = SubResource("BoxMesh_kln2b")
 [node name="FuentePoder" type="MeshInstance3D" parent="Base"]
 
 [node name="MT" type="Node3D" parent="."]
+transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1.0000002, 0, 0, 0)
 
 [node name="Riel" type="MeshInstance3D" parent="MT"]
 
 [node name="Cabezal" type="MeshInstance3D" parent="MT"]
-transform = Transform3D(-0.036050707, 0, 0.99934995, 0, 1, 0, -0.99934995, 0, -0.036050707, 0, 0.079, 0)
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0.079, 0)
 mesh = SubResource("BoxMesh_rgh2o")
 
 [node name="Cinta" type="Node3D" parent="MT"]
 
 [node name="Cubo0" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.003957668, 0.02778244, 0.015473789)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.004, 0.028, 0)
 
 [node name="Cubo1" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.052688546, 0.02778244, 0.02078135)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.053, 0.028, 0)
 
 [node name="Cubo2" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.10229617, 0.02778244, 0.027871989)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.102, 0.028, 0)
 
 [node name="Cubo3" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.1549237, 0.02778244, 0.029400982)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.155, 0.028, 0)
 
 [node name="Cubo4" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.20577025, 0.02778244, 0.03966745)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.206, 0.028, 0)
 
 [node name="Cubo5" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.2547419, 0.02778244, 0.044875912)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.255, 0.028, 0)
 
 [node name="Cubo6" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.30503353, 0.02778244, 0.05022484)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.305, 0.028, 0)
 
 [node name="Cubo7" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.35665274, 0.02778244, 0.055714875)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.357, 0.028, 0)
 
 [node name="Cubo8" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.4082644, 0.02778244, 0.061204195)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.408, 0.028, 0)
 
 [node name="Cubo9" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.45923123, 0.02778244, 0.06662482)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.459, 0.028, 0)
 
 [node name="Cubo10" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.5095228, 0.02778244, 0.07197368)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.51, 0.028, 0)
 
 [node name="Cubo11" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.5634181, 0.02778244, 0.07770589)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.563, 0.028, 0)
 
 [node name="Cubo12" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.61367923, 0.02778244, 0.08305153)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.614, 0.028, 0)
 
 [node name="Cubo13" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.66632277, 0.02778244, 0.088650435)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.666, 0.028, 0)
 
 [node name="Cubo14" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.7153551, 0.02778244, 0.093865424)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.715, 0.028, 0)
 
 [node name="Cubo15" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.7630976, 0.02778244, 0.098943084)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.763, 0.028, 0)
 
 [node name="Cubo16" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.8084506, 0.02778244, 0.10376674)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.808, 0.028, 0)
 
 [node name="Cubo17" parent="MT/Cinta" instance=ExtResource("1_r150o")]
-transform = Transform3D(0.9984124, 0, 0.056326896, 0, 1, 0, -0.056326896, 0, 0.9984124, -0.8610786, 0.02778244, 0.1093643)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.861, 0.028, 0)
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(-0.99612904, 0, -0.08790323, 0, 1, 0, 0.08790323, 0, -0.99612904, -0.13101155, 0.04496765, -0.18271911)
@@ -151,6 +168,14 @@ text = "Ejecutar"
 [node name="Reiniciar" type="Button" parent="UI/VBoxContainer"]
 layout_mode = 2
 text = "Reiniciar"
+
+[node name="Label" type="Label" parent="UI"]
+offset_left = 417.0
+offset_top = 2.0
+offset_right = 457.0
+offset_bottom = 25.0
+text = "q0"
+label_settings = SubResource("LabelSettings_v1gob")
 
 [node name="LogicController" type="Node" parent="."]
 script = ExtResource("4_pbw6q")
