@@ -126,6 +126,9 @@ transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.808, 0.0
 
 [node name="Cubo17" parent="MT/Cinta" instance=ExtResource("1_r150o")]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.861, 0.028, 0)
+disable_mode = 1
+collision_layer = 0
+collision_mask = 0
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(-0.99612904, 0, -0.08790323, 0, 1, 0, 0.08790323, 0, -0.99612904, -0.13101155, 0.04496765, -0.18271911)
