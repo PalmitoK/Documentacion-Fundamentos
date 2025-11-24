@@ -4,9 +4,9 @@
 
 [node name="CSGBox3D" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.018136978, 0)
-size = Vector3(0.97, 0.1, 0.05)
+size = Vector3(0.92, 0.1, 0.05)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="."]
 transform = Transform3D(0.9993644, 0, -0.035649523, 0, 1, 0, 0.035649523, 0, 0.9993644, 0, 0.007933617, 0)
 operation = 2
-size = Vector3(0.93, 0.09, 1)
+size = Vector3(0.9, 0.09, 1)
