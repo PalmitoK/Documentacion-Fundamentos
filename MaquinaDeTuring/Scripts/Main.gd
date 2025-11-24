@@ -74,11 +74,7 @@ func _on_btn_simular_pressed():
 	estado_actual = TuringDefs.State.Q0
 	index_cabezal = 0
 	
-	# --- CORRECCIÓN GLOBAL ---
-	# Usamos global_position para ignorar cualquier desfase entre el Riel y la Cinta
 	if cinta_visuals.size() > 0:
-		# Convertimos la posición global del cubo al espacio local del cabezal para evitar saltos raros
-		# O simplemente movemos el global_position del cabezal directamente (más fácil)
 		cabezal.global_position.x = cinta_visuals[0].global_position.x
 	else:
 		cabezal.position.x = 0
@@ -111,7 +107,6 @@ func _ejecutar_paso():
 		print("FIN PROCESO - Iniciando limpieza final")
 		if ui_label: ui_label.text = "CÁLCULO TERMINADO"
 		
-		# --- LIMPIEZA FINAL CON MOVIMIENTO GLOBAL ---
 		var cubo_actual = cinta_visuals[index_cabezal]
 		if cubo_actual.valor_logico == TuringDefs.ColorCode.VERDE or cubo_actual.valor_logico == TuringDefs.ColorCode.AZUL:
 			print("Limpiando separador bajo el cabezal...")
@@ -124,7 +119,6 @@ func _ejecutar_paso():
 				print("Limpiando separador anterior...")
 				cubo_atras.pintar(TuringDefs.ColorCode.BLANCO)
 				
-				# Retroceso visual usando Global Position
 				var tween_back = create_tween()
 				tween_back.tween_property(cabezal, "global_position:x", cubo_atras.global_position.x, 0.5).set_trans(Tween.TRANS_SINE)
 
@@ -141,16 +135,12 @@ func _ejecutar_paso():
 	
 	index_cabezal += dir
 	
-	# --- MOVIMIENTO GLOBAL EN EJE X ---
 	var tween = create_tween()
 	if index_cabezal >= 0 and index_cabezal < cinta_visuals.size():
 		var siguiente_cubo = cinta_visuals[index_cabezal]
 		
-		# AL USAR "global_position:x", EL CABEZAL IRÁ EXACTAMENTE A LA COORDENADA X DEL CUBO
-		# Esto asegura que siga el largo del riel si los cubos están debajo de él.
 		tween.tween_property(cabezal, "global_position:x", siguiente_cubo.global_position.x, VELOCIDAD_PASO)
 	else:
-		# Si se sale de la cinta, calculamos una posición global segura
 		var pos_safe = cinta_visuals[0].global_position.x + (index_cabezal * ANCHO_CELDA)
 		tween.tween_property(cabezal, "global_position:x", pos_safe, VELOCIDAD_PASO)
 		

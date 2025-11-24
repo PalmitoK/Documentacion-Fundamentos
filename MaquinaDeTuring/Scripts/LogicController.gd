@@ -39,7 +39,7 @@ func _configurar_tablas():
 		},
 		TuringDefs.State.Q1: { 
 			TuringDefs.ColorCode.ROJO:  { "next": TuringDefs.State.Q1, "write": TuringDefs.ColorCode.ROJO, "move": TuringDefs.Move.DERECHA },
-			TuringDefs.ColorCode.VERDE: { "next": TuringDefs.State.Q2, "write": TuringDefs.ColorCode.VERDE, "move": TuringDefs.Move.DERECHA }, # Pasa el separador y entra a B
+			TuringDefs.ColorCode.VERDE: { "next": TuringDefs.State.Q2, "write": TuringDefs.ColorCode.VERDE, "move": TuringDefs.Move.DERECHA },
 		},
 		TuringDefs.State.Q2: { 
 			TuringDefs.ColorCode.ROJO:   { "next": TuringDefs.State.Q3, "write": TuringDefs.ColorCode.VERDE, "move": TuringDefs.Move.IZQUIERDA },
