@@ -1,0 +1,645 @@
+[gd_scene format=3 uid="uid://d00f131oenv1o"]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D"]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+size = Vector3(1.8, 0.012, 1)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="CSGBox3D"]
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.07763672)
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGMesh3D3" type="CSGMesh3D" parent="CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.24069214)
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGBox3D/CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.31930542)
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGMesh3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGMesh3D3" type="CSGMesh3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.3991089)
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGMesh3D3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGMesh3D4" type="CSGMesh3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.48446655)
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGMesh3D4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGMesh3D5" type="CSGMesh3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6409302)
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGMesh3D5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGMesh3D6" type="CSGMesh3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.73239136)
+operation = 2
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="CSGMesh3D6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.006, -0.435)
+size = Vector3(0.05, 0.01, 0.05)
