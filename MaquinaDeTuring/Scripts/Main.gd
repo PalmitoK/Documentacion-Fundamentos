@@ -42,6 +42,21 @@ func cargar_cinta_existente():
 func _on_cubo_cliqueado(cubo_ref):
 	if simulando: return
 	
+	if pincel_actual == TuringDefs.ColorCode.AZUL or pincel_actual == TuringDefs.ColorCode.VERDE:
+		
+		for c in cinta_visuals:
+			var es_separador = (c.valor_logico == TuringDefs.ColorCode.AZUL or c.valor_logico == TuringDefs.ColorCode.VERDE)
+			
+			if es_separador and c != cubo_ref:
+				print("BLOQUEADO: Ya existe un separador en la cinta.")
+				if ui_label: ui_label.text = "¡Ya hay un separador colocado!"
+				
+				var tween = create_tween()
+				tween.tween_property(cubo_ref, "scale", Vector3(1.2, 1.2, 1.2), 0.1)
+				tween.tween_property(cubo_ref, "scale", Vector3(1.0, 1.0, 1.0), 0.1)
+				
+				return 
+	
 	if cubo_ref.valor_logico == pincel_actual:
 		print("Apagando cubo")
 		cubo_ref.pintar(TuringDefs.ColorCode.BLANCO)
@@ -71,25 +86,18 @@ func analizar_entradas_A_y_B() -> Dictionary:
 	for cubo in cinta_visuals:
 		var val = cubo.valor_logico
 		
-		# 1. Si es ROJO, sumamos al contador correspondiente
 		if val == TuringDefs.ColorCode.ROJO:
 			if not ya_pase_separador:
 				conteo_a += 1
 			else:
 				conteo_b += 1
 		
-		# 2. Si es SEPARADOR (Verde o Azul), cambiamos el flag
 		elif val == TuringDefs.ColorCode.VERDE or val == TuringDefs.ColorCode.AZUL:
 			if ya_pase_separador:
-				# Si ya habíamos pasado un separador y encontramos otro, 
-				# detenemos el conteo (asumiendo que solo hay una operación binaria)
 				break
 			ya_pase_separador = true
 		
-		# 3. Si es BLANCO (espacio vacío)
 		elif val == TuringDefs.ColorCode.BLANCO:
-			# Opcional: Si tu cinta no debe tener huecos, podrías hacer un break aquí.
-			# Por ahora lo ignoramos.
 			pass
 			
 	print("Análisis Previo -> A (Rojos antes): ", conteo_a, " | B (Rojos después): ", conteo_b)
@@ -203,44 +211,32 @@ func _on_button_4_pressed() -> void:
 func _on_button_5_pressed() -> void:
 	if simulando: return 
 	
-	# 1. VERIFICACIÓN RÁPIDA / SILENCIOSA
-	# Esto cuenta A y B instantáneamente sin mover el cabezal
 	var resultados = analizar_entradas_A_y_B()
 	var input_a = resultados["A"]
 	var input_b = resultados["B"]
 	
-	# 2. DETECTAR MODO (SUMA O RESTA)
 	modo_suma = true 
 	var separador_encontrado = false
 	
 	for cubo in cinta_visuals:
 		if cubo.valor_logico == TuringDefs.ColorCode.VERDE:
-			modo_suma = false # Es Resta
+			modo_suma = false 
 			separador_encontrado = true
 			break
 		elif cubo.valor_logico == TuringDefs.ColorCode.AZUL:
-			modo_suma = true # Es Suma
+			modo_suma = true 
 			separador_encontrado = true
 			break
 			
-	# -----------------------------------------------------------
-	# 3. BLOQUE DE SEGURIDAD (NUEVO)
-	# Aquí usamos el conteo rápido para decidir si abortamos
-	# -----------------------------------------------------------
-	if not modo_suma: # Si es RESTA
+	if not modo_suma: 
 		if input_b > input_a:
 			print("ALERTA: Intento de resta negativa (", input_a, " - ", input_b, ")")
 			if ui_label: ui_label.text = "ERROR: B es mayor que A"
-			# NO iniciamos la simulación visual, retornamos aquí.
 			return 
 	
 	if not separador_encontrado and input_a > 0:
-		# Opcional: Avisar si no hay separador
 		print("Aviso: No hay separador, se asume suma")
-	# -----------------------------------------------------------
-
-	# 4. INICIO DE SIMULACIÓN VISUAL
-	# (Solo llegamos aquí si pasó la validación anterior)
+	
 	simulando = true
 	estado_actual = TuringDefs.State.Q0
 	index_cabezal = 0
