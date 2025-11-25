@@ -1,0 +1,11 @@
+Model Information:
+* title:	Aula 11 Circuitos eletricos no corpo humano
+* source:	https://sketchfab.com/3d-models/aula-11-circuitos-eletricos-no-corpo-humano-469eb7942d0d440ca51ef3f40e752568
+* author:	Robótica Paraná (https://sketchfab.com/roboticaparana)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Aula 11 Circuitos eletricos no corpo humano" (https://sketchfab.com/3d-models/aula-11-circuitos-eletricos-no-corpo-humano-469eb7942d0d440ca51ef3f40e752568) by Robótica Paraná (https://sketchfab.com/roboticaparana) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

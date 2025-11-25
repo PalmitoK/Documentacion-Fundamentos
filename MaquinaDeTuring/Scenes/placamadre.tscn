@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://bltelq644wf5k"]
+
+[ext_resource type="PackedScene" uid="uid://b0udwax3b766i" path="res://scene.gltf" id="1_1shmh"]
+
+[node name="Sketchfab_Scene" instance=ExtResource("1_1shmh")]
