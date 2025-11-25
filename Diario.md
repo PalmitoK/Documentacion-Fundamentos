@@ -178,3 +178,33 @@ Se decidió crear una simulación interactiva en 3D utilizando el motor Godot pa
 * Se programó el desplazamiento del cabezal utilizando *Tweens* para simular el movimiento del motor paso a paso.
 * Se aseguró que el movimiento siga estrictamente el orden físico de los cubos (de izquierda a derecha).
 * Se añadió una rutina de limpieza final: al llegar al estado *Halt* ($q_H$), la máquina borra automáticamente el separador sobrante y ajusta la posición del cabezal para mostrar el resultado limpio.
+
+## Estructura de Scripts 
+
+### 1. TuringDefs.gd (Definiciones Globales)
+Actúa como el diccionario del sistema. Centraliza los códigos para evitar errores y facilitar cambios futuros.
+- **Enums:**
+  - `ColorCode`: Define los símbolos de la cinta (BLANCO=0, ROJO=1, AZUL=+, VERDE=-).
+  - `State`: Lista los estados de la máquina (Q0 a QH).
+  - `Move`: Define direcciones (Derecha, Izquierda, Quieto).
+
+### 2. Cubo.gd (Celda de Memoria)
+Controla el comportamiento individual de cada celda de la cinta.
+- **Visualización:** Cambia el color y la emisión de luz (brillo) según el valor lógico asignado.
+- **Interacción:** Detecta la entrada del usuario (clics) para "escribir" datos manualmente antes de iniciar la simulación.
+
+### 3. LogicController.gd (Motor Lógico)
+Es el "cerebro" matemático. No maneja gráficos, solo datos.
+- Contiene las **Tablas de Transición** para Suma y Resta (implementadas como diccionarios anidados).
+- Función `obtener_transicion()`: Recibe el estado actual y el color leído, y devuelve la siguiente acción (Escribir, Mover, Próximo Estado).
+
+### 4. Main.gd (Controlador Principal)
+Orquesta la simulación conectando la lógica con la parte visual.
+- **Validación (`analizar_entradas`):** Antes de correr, verifica que la operación sea válida (por ejemplo, impide restas donde B > A).
+- **Ciclo de Ejecución:** Usa un sistema recursivo con animaciones (*Tweens*) para mover el cabezal suavemente, leer el cubo, consultar al `LogicController` y ejecutar la acción.
+- **Limpieza:** Al llegar al estado de parada (QH), elimina los operadores (Azul/Verde) para dejar solo el resultado numérico limpio.
+
+### 5. CameraMov.gd (Visualización)
+Gestiona la perspectiva del usuario.
+- **Modo Edición:** Permite volar libremente con WASD y mouse para configurar la cinta.
+- **Modo Seguimiento:** Cuando inicia la simulación, la cámara se ancla al cabezal para seguir automáticamente el proceso de cálculo paso a paso.
