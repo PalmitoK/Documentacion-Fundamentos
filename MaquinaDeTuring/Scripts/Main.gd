@@ -5,6 +5,7 @@ extends Node3D
 @onready var logic = $LogicController
 @onready var ui_label = $UI/Label
 @onready var camara = $Camera3D
+@onready var motor = $Base/Sketchfab_Scene4
 
 var cinta_visuals = [] 
 var pincel_actual = TuringDefs.ColorCode.ROJO
@@ -18,6 +19,10 @@ const VELOCIDAD_PASO = 0.5
 
 func _ready():
 	cargar_cinta_existente()
+
+func _process(delta):
+	if motor and cabezal:
+		motor.global_position.x = cabezal.global_position.x
 
 func cargar_cinta_existente():
 	cinta_visuals.clear()
