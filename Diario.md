@@ -208,3 +208,16 @@ Orquesta la simulación conectando la lógica con la parte visual.
 Gestiona la perspectiva del usuario.
 - **Modo Edición:** Permite volar libremente con WASD y mouse para configurar la cinta.
 - **Modo Seguimiento:** Cuando inicia la simulación, la cámara se ancla al cabezal para seguir automáticamente el proceso de cálculo paso a paso.
+
+## Diseño de Maquina Turing
+
+# 1. Visión General
+- La máquina implementa suma y resta en unaria usando una cinta de cubos con LEDs.
+- El cabezal se desplaza por un riel superior y lee el color de cada celda con un sensor.
+- La electrónica solo mueve el cabezal y cambia LEDs; el “cálculo” lo definen las tablas de transición físicas (suma/resta).
+
+# 2. Arquitectura Física
+- Cinta: fila de cubos (celdas) con un LED RGB por cubo.
+- Cabezal: carro móvil con sensor de color.
+- Movimiento: A travez de un motor que muve el cabezal hacia delante o atras en base al color del led que detecte el sensor.
+- Control: Arduino UNO/Nano (5 V), para motor.
