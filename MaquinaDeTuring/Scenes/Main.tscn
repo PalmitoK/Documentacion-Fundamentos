@@ -1,10 +1,17 @@
-[gd_scene load_steps=14 format=3 uid="uid://dmorpt0tjq47d"]
+[gd_scene load_steps=21 format=3 uid="uid://dmorpt0tjq47d"]
 
 [ext_resource type="PackedScene" uid="uid://dwhn0sryp1nov" path="res://Scenes/ SoporteRiel.tscn" id="1_kln2b"]
 [ext_resource type="PackedScene" uid="uid://yrm8wyo235yp" path="res://Scenes/Cubo.tscn" id="1_r150o"]
 [ext_resource type="Script" uid="uid://cmhj7wx3ib6h7" path="res://Scripts/Main.gd" id="1_rgh2o"]
+[ext_resource type="PackedScene" uid="uid://dg5f25jtfb07h" path="res://Scenes/conector.tscn" id="2_vy5pj"]
+[ext_resource type="PackedScene" uid="uid://bxywaivjsceqx" path="res://Scenes/Cables/plastico_preto.tscn" id="3_4kpch"]
+[ext_resource type="PackedScene" uid="uid://dw7rhr2p1nca6" path="res://Scenes/branco_material.tscn" id="4_bmxlf"]
 [ext_resource type="Script" uid="uid://ccc1ifie0ry36" path="res://Scripts/LogicController.gd" id="4_pbw6q"]
 [ext_resource type="Script" uid="uid://bdpda1yv4i1m6" path="res://Scenes/CameraMov.gd" id="4_v1gob"]
+[ext_resource type="PackedScene" uid="uid://fla64xjt8wwb" path="res://Scenes/jumper_negro.tscn" id="5_4kpch"]
+[ext_resource type="PackedScene" uid="uid://b5v0yyoufcbmc" path="res://Scenes/jumper_rojo.tscn" id="6_grg3l"]
+[ext_resource type="PackedScene" uid="uid://by4d3tbl8thny" path="res://scene.gltf" id="7_bmxlf"]
+[ext_resource type="PackedScene" uid="uid://bfff0edqtht1j" path="res://Scenes/Motor/motor.gltf" id="9_grg3l"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_c1w88"]
 size = Vector3(2, 0.02, 2)
@@ -49,18 +56,255 @@ script = ExtResource("1_rgh2o")
 [node name="Base" type="Node3D" parent="."]
 
 [node name="Tablero" type="MeshInstance3D" parent="Base"]
-transform = Transform3D(-0.72425604, 0, -0.6895309, 0, 1, 0, 0.6895309, 0, -0.72425604, -0.52183247, -0.009359131, 0.006214618)
+transform = Transform3D(-0.7242555, 0, -0.6895303, 0, 1, 0, 0.6895303, 0, -0.7242555, -0.5164768, -0.008193823, 0.0053586466)
 mesh = SubResource("BoxMesh_c1w88")
 surface_material_override/0 = SubResource("StandardMaterial3D_r150o")
+
+[node name="Conector10" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.19436377, -0.98070335, 0.021057207, 0.009613682, 0.019561319, 0.9997623, -0.9808822, 0.19451997, 0.0056260345, -0.2885161, 0.031146191, -0.59797686)
+
+[node name="Conector13" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.2993116, -0.9539124, 0.021542177, 0.0096136825, 0.019561319, 0.9997624, -0.9541073, 0.29944757, 0.0033155791, -0.29777998, 0.031146191, -0.5879977)
+
+[node name="Conector11" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.19436377, -0.98070335, 0.021057207, 0.009613682, 0.019561319, 0.9997623, -0.9808822, 0.19451997, 0.0056260345, -0.24912202, 0.02656465, -0.5940057)
+
+[node name="Conector50" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.19436386, -0.9807031, 0.021057205, 0.009613682, 0.019561319, 0.9997623, -0.9808819, 0.19452009, 0.0056260303, -0.23437718, 0.02656465, -0.57780147)
+
+[node name="Conector51" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.19436392, -0.9807031, 0.021057205, 0.009613682, 0.019561319, 0.9997623, -0.9808818, 0.19452012, 0.0056260303, -0.29243645, 0.02656465, -0.51869357)
+
+[node name="Conector12" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.23790796, 0.029065713, -0.5902988)
+
+[node name="Conector48" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768442, 0.025266897, 0.011535507, 0.023471734, 1.199715, -1.1770588, 0.23342404, 0.0067508575, -0.22317323, 0.029065713, -0.57627046)
+
+[node name="Conector49" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768441, 0.025266897, 0.011535507, 0.023471734, 1.199715, -1.1770586, 0.2334241, 0.0067508547, -0.2873931, 0.029065713, -0.50645626)
+
+[node name="Conector40" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.051579714, 0.029065713, -0.41327238)
+
+[node name="Conector44" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.11870688, 0.028395623, -0.34424925)
+
+[node name="Conector45" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.07632816, 0.028395623, -0.30296004)
+
+[node name="Conector41" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.010271817, 0.029065713, -0.3731615)
+
+[node name="Conector42" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.18463895, 0.029065713, -0.18799065)
+
+[node name="Conector46" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768442, 0.025266897, 0.011535507, 0.023471734, 1.199715, -1.1770587, 0.23342407, 0.0067508565, 0.11847916, 0.029065713, -0.118499026)
+
+[node name="Conector47" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768442, 0.025266897, 0.011535507, 0.023471734, 1.199715, -1.1770587, 0.23342407, 0.0067508565, 0.1606057, 0.029065713, -0.07720795)
+
+[node name="Conector43" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.22732446, 0.029065713, -0.14735173)
+
+[node name="Conector14" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.23109344, 0.029065713, -0.47961748)
+
+[node name="Conector15" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.20049666, 0.029065713, -0.45048767)
+
+[node name="Conector16" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.17109875, 0.029065713, -0.42249927)
+
+[node name="Conector17" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.13288099, 0.029065713, -0.38611385)
+
+[node name="Conector32" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.04933703, 0.029065713, -0.4023463)
+
+[node name="Conector36" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.10764834, 0.029065713, -0.34109843)
+
+[node name="Conector37" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.07200831, 0.029065713, -0.30599022)
+
+[node name="Conector33" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.013215572, 0.029065713, -0.36795676)
+
+[node name="Conector34" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.18696061, 0.029065713, -0.1773782)
+
+[node name="Conector38" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.12790415, 0.029065713, -0.11534764)
+
+[node name="Conector39" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.1647707, 0.029065713, -0.08110824)
+
+[node name="Conector35" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.2232481, 0.029065713, -0.14283055)
+
+[node name="Conector18" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.09580451, 0.029065713, -0.35081503)
+
+[node name="Conector19" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.055410534, 0.029065713, -0.31235772)
+
+[node name="Conector20" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, -0.018113345, 0.029065713, -0.2768488)
+
+[node name="Conector21" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.012232959, 0.029065713, -0.24795748)
+
+[node name="Conector22" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.04264778, 0.029065713, -0.2190009)
+
+[node name="Conector23" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.08790624, 0.029065713, -0.17591241)
+
+[node name="Conector24" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.1177758, 0.029065713, -0.14747497)
+
+[node name="Conector25" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.14802065, 0.029065713, -0.11868025)
+
+[node name="Conector26" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.1902835, 0.029065713, -0.078443766)
+
+[node name="Conector27" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.22783193, 0.029065713, -0.04269561)
+
+[node name="Conector28" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.26566997, 0.029065713, -0.0066717565)
+
+[node name="Conector29" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.30323157, 0.029065713, 0.029088944)
+
+[node name="Conector30" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.33368394, 0.029065713, 0.05808121)
+
+[node name="Conector31" parent="Base/Tablero" instance=ExtResource("2_vy5pj")]
+transform = Transform3D(-0.23323655, -1.1768444, 0.025266899, 0.011535507, 0.023471734, 1.199715, -1.1770589, 0.23342401, 0.0067508584, 0.37092957, 0.029065713, 0.093541056)
+
+[node name="PlasticoPreto_002-material2" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228706, 1.4970434, -0.0082698, 0.02787972, 0.03912264, 0.9997623, 2.1706662, 1.3256435, -0.02016649, -0.20675236, -0.0018672757, -0.50733197)
+
+[node name="PlasticoPreto_002-material3" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228708, 1.4970434, -0.008269802, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256437, -0.020166492, -0.17621894, -0.0018672757, -0.47826248)
+
+[node name="PlasticoPreto_002-material4" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970435, -0.008269802, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256438, -0.020166494, -0.14684694, -0.0018672757, -0.45029873)
+
+[node name="PlasticoPreto_002-material5" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269804, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166498, -0.10863745, -0.0018672757, -0.4139212)
+
+[node name="PlasticoPreto_002-material6" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166501, -0.07148889, -0.0018672757, -0.37855375)
+
+[node name="PlasticoPreto_002-material7" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, -0.030963868, -0.0018672757, -0.33997172)
+
+[node name="PlasticoPreto_002-material8" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.006293446, -0.0018672757, -0.30450073)
+
+[node name="PlasticoPreto_002-material9" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.036423296, -0.0018672757, -0.2758155)
+
+[node name="PlasticoPreto_002-material10" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.066853136, -0.0018672757, -0.24684463)
+
+[node name="PlasticoPreto_002-material11" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.11236057, -0.0018672757, -0.20351909)
+
+[node name="PlasticoPreto_002-material12" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.1421592, -0.0018672757, -0.17514914)
+
+[node name="PlasticoPreto_002-material13" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.17257246, -0.0018672757, -0.14619395)
+
+[node name="PlasticoPreto_002-material14" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.21445498, -0.0018672757, -0.10631955)
+
+[node name="PlasticoPreto_002-material15" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.2523007, -0.0018672757, -0.07028839)
+
+[node name="PlasticoPreto_002-material16" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.28992066, -0.0018672757, -0.034472167)
+
+[node name="PlasticoPreto_002-material17" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.327364, -0.0018672757, 0.0011759102)
+
+[node name="PlasticoPreto_002-material18" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.35791048, -0.0018672757, 0.03025785)
+
+[node name="PlasticoPreto_002-material19" parent="Base/Tablero" instance=ExtResource("3_4kpch")]
+transform = Transform3D(-1.9228709, 1.4970437, -0.008269805, 0.02787972, 0.03912264, 0.9997623, 2.1706665, 1.3256439, -0.020166503, 0.39556584, -0.0018672757, 0.06610781)
 
 [node name="SoporteRiel" parent="Base" instance=ExtResource("1_kln2b")]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -0.42404854, 0.037, 0)
 
 [node name="Arduino" type="MeshInstance3D" parent="Base"]
-transform = Transform3D(0.9986167, 0, 0.05257994, 0, 1, 0, -0.05257994, 0, 0.9986167, -0.38621104, 0.0029907227, 0.47850204)
+transform = Transform3D(0.9986166, 0, 0.052579932, 0, 1, 0, -0.052579932, 0, 0.9986166, -0.38621098, 0.0029907227, 0.3553263)
 mesh = SubResource("BoxMesh_kln2b")
 
 [node name="FuentePoder" type="MeshInstance3D" parent="Base"]
+
+[node name="branco-material" parent="Base" instance=ExtResource("4_bmxlf")]
+transform = Transform3D(3.9999993, 0, 0, 0, -8.742278e-08, 1.5, 0, -1.9999996, -6.556706e-08, -0.37757552, 0.022278294, 0.22509618)
+
+[node name="branco-material2" parent="Base" instance=ExtResource("4_bmxlf")]
+transform = Transform3D(3.9999988, 0, 0, 0, -8.742278e-08, 1.5, 0, -1.9999994, -6.556704e-08, -0.70625395, 0.022278294, 0.22503242)
+
+[node name="branco-material3" parent="Base" instance=ExtResource("4_bmxlf")]
+transform = Transform3D(3.9999986, 0, 0, 0, -8.742278e-08, 1.5, 0, -1.9999993, -6.5567036e-08, -0.051797416, 0.022278294, 0.22509614)
+
+[node name="JUMPER_PRETO-material2" parent="Base" instance=ExtResource("5_4kpch")]
+transform = Transform3D(1.4638312, 0.9535588, -0.03918585, 0.060869344, -0.005533119, 1.9990579, 1.3614302, -1.025034, -0.04724432, 0.07155373, 0.028945062, 0.25965565)
+
+[node name="JUMPER_PRETO-material7" parent="Base" instance=ExtResource("5_4kpch")]
+transform = Transform3D(1.7966758, -0.15217073, -0.030600268, 0.05478241, -0.011461462, 0.99952894, -0.09462398, -2.8959816, -0.0023479408, 0.04420754, 0.018527415, 0.25210205)
+
+[node name="JUMPER_PRETO-material3" parent="Base" instance=ExtResource("5_4kpch")]
+transform = Transform3D(0.27357846, 1.68402, -0.000496337, 0.06086935, -0.006718801, 1.9990581, 1.9802647, -0.232445, -0.061378423, -0.2492903, 0.028945062, 0.26187786)
+
+[node name="JUMPER_PRETO-material4" parent="Base" instance=ExtResource("5_4kpch")]
+transform = Transform3D(0.27357835, 1.6840196, -0.0004963368, 0.06086935, -0.006718801, 1.9990581, 1.9802642, -0.23244494, -0.06137841, -0.57548535, 0.028945062, 0.26187775)
+
+[node name="JUMPER_PRETO-material5" parent="Base" instance=ExtResource("5_4kpch")]
+transform = Transform3D(0.27357832, 1.6840194, -0.0004963367, 0.06086935, -0.006718801, 1.9990581, 1.9802641, -0.23244493, -0.061378404, -0.5754853, 0.028945062, 0.17658529)
+
+[node name="JUMPER_PRETO-material6" parent="Base" instance=ExtResource("5_4kpch")]
+transform = Transform3D(0.27357823, 1.6840191, -0.00049633655, 0.06086935, -0.006718801, 1.9990581, 1.9802637, -0.23244488, -0.061378393, -0.24944285, 0.028945062, 0.17658524)
+
+[node name="JUMPER_VERMELHO-material3" parent="Base" instance=ExtResource("6_grg3l")]
+transform = Transform3D(-1.4862888, -1.6059129, -2.9248628e-08, 0, -1.0490729e-07, 1, -1.3382605, 1.7835469, 3.2483893e-08, 0.09367825, 0.03230829, 0.23717062)
+
+[node name="JUMPER_VERMELHO-material8" parent="Base" instance=ExtResource("6_grg3l")]
+transform = Transform3D(-2.4965253, 0.19499648, 2.3036666e-09, 0, -1.6173213e-07, 1, 0.13175437, 3.6948578, 4.3650637e-08, 0.036812052, 0.030914512, 0.19593349)
+
+[node name="JUMPER_VERMELHO-material4" parent="Base" instance=ExtResource("6_grg3l")]
+transform = Transform3D(-0.07447361, -2.2984035, -4.3681055e-08, 0, -1.0053619e-07, 1, -1.9986123, 0.085644655, 1.6276728e-09, -0.2072651, 0.029089577, 0.27244708)
+
+[node name="JUMPER_VERMELHO-material6" parent="Base" instance=ExtResource("6_grg3l")]
+transform = Transform3D(-0.07447359, -2.2984028, -4.3681045e-08, 0, -1.0053619e-07, 1, -1.9986119, 0.08564463, 1.6276724e-09, -0.20726505, 0.029089577, 0.17651924)
+
+[node name="JUMPER_VERMELHO-material5" parent="Base" instance=ExtResource("6_grg3l")]
+transform = Transform3D(-0.07447359, -2.2984028, -4.3681045e-08, 0, -1.0053619e-07, 1, -1.9986119, 0.08564463, 1.6276724e-09, -0.5352447, 0.029089577, 0.272447)
+
+[node name="JUMPER_VERMELHO-material7" parent="Base" instance=ExtResource("6_grg3l")]
+transform = Transform3D(-0.07447357, -2.298402, -4.3681034e-08, 0, -1.0053619e-07, 1, -1.9986116, 0.08564461, 1.6276721e-09, -0.5352445, 0.029089577, 0.17625332)
+
+[node name="Sketchfab_Scene" parent="Base" instance=ExtResource("7_bmxlf")]
+transform = Transform3D(-0.000102109196, 0.14999978, 6.5567014e-09, 0, -6.5567085e-09, 0.15000002, 0.14999978, 0.000102109196, 4.4628017e-12, 0.15219428, -0.020332813, 0.21774758)
+
+[node name="Sketchfab_Scene2" parent="Base" instance=ExtResource("7_bmxlf")]
+transform = Transform3D(-0.000102109196, 0.14999978, 6.5567014e-09, 0, -6.5567085e-09, 0.15000002, 0.14999978, 0.000102109196, 4.4628017e-12, 0.15219428, -0.020332813, 0.21774758)
+
+[node name="Sketchfab_Scene3" parent="Base" instance=ExtResource("9_grg3l")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0.051957916, 0.03396211, 0)
+
+[node name="Sketchfab_Scene4" parent="Base" instance=ExtResource("9_grg3l")]
+transform = Transform3D(-9.900735e-06, -6.9764366e-07, -0.0009999493, -4.3475397e-06, -0.0009999905, 7.407116e-07, -0.0009999403, 4.3547025e-06, 9.897612e-06, -0.003179708, 0.07858128, 0)
 
 [node name="MT" type="Node3D" parent="."]
 transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1.0000002, 0, 0, 0)
