@@ -83,5 +83,6 @@ mesh = SubResource("ArrayMesh_n0afm")
 skeleton = NodePath("")
 
 [node name="Metal-material10" type="MeshInstance3D" parent="."]
+visible = false
 mesh = SubResource("ArrayMesh_268qq")
 skeleton = NodePath("")
